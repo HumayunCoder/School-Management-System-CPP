@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+
+# Intermediate files
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.ipch
+
+# Executables
+*.exe
+
+# Logs
+*.log
